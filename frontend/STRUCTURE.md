@@ -1,7 +1,3 @@
-React Query → server state (API data, caching, fetching)
-Jotai → client/global UI state (theme, auth modal, sidebar, filters)
-
-
 src/
 ├── app/                          # App-level setup
 │   ├── App.tsx                   # Root component
@@ -53,7 +49,6 @@ src/
 │   └── jotai.ts                  # Jotai store / DevTools setup
 │
 └── assets/                       # Images, fonts, static files
-
 
 
 React Query → server state (API data, caching, fetching)
