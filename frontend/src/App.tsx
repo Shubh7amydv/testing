@@ -5,7 +5,7 @@ function App() {
   const [count, setCount] = useAtom(countAtom);
 
   return (
-    <div className="p-10 background-blue">
+    <div className="p-10 ">
       <h1 className="text-3xl mb-4">{count}</h1>
 
       <button
