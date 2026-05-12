@@ -51,6 +51,5 @@ src/
 └── assets/                       # Images, fonts, static files
 
 
-
 React Query → server state (API data, caching, fetching)
 Jotai → client/global UI state (theme, auth modal, sidebar, filters)
