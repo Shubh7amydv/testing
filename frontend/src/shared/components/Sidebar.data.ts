@@ -20,6 +20,11 @@ export const sidebarMenu: SidebarItemType[] = [
     icon: Users,
     children: [
       {
+        label: "All Student",
+        path: "/student/all-student",
+        icon: UserPlus,
+      },
+      {
         label: "Make Admission",
         path: "/student/make-admission",
         icon: UserPlus,
