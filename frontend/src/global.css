@@ -1,4 +1,4 @@
-@import "tailwindcss";
+ @import "tailwindcss";
 
 :root {
   --sidebar-bg: #0a0d14;
@@ -21,4 +21,8 @@ body {
   margin: 0;
   font-family: 'Sora', Inter, sans-serif;
   background: #f0f2f5;
-}
+} 
+
+
+
+
