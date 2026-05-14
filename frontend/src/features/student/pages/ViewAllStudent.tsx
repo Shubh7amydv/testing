@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Search, RotateCcw,CreditCard, ChevronLeft, ChevronRight } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { useAdmissionFilters } from "../hooks/useAddmissionFilters";
-import StatusBadge from "../components/statusBadge";
+import StatusBadge from "../components/StatusBadge";
 import type { Admission, AdmissionStatus, StudentType } from "../types/addmission.types";
 
 const CLASS_OPTIONS = [
