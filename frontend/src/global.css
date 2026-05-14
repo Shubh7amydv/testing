@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --sidebar-bg: #0a0d14;
-  --sidebar-border: #1e2535;
+  --sidebar-bg: #1a3165;
+  --sidebar-border: #d2d8e6;
   --sidebar-hover: rgba(255, 255, 255, 0.04);
   --sidebar-active-bg: rgba(59, 130, 246, 0.12);
-  --sidebar-active-border: #3b82f6;
+  --sidebar-active-border: #2d76eb;
 
   --text-primary: #e8f0ff;
   --text-secondary: #6b7c99;
-  --text-muted: #2d3a52;
+  --text-muted: #2265e3;
 
-  --border-color: #1e2535;
+  --border-color: #466ec5;
   --brand-primary: #3b82f6;
 }
 
